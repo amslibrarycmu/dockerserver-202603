@@ -1,0 +1,15 @@
+.env
+*.env
+.env.*
+*.sql
+*.pem
+*.key
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+database/*
+!database/*.sql
+!database/init.sql
