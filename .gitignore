@@ -13,3 +13,5 @@ npm-debug.log*
 database/*
 !database/*.sql
 !database/init.sql
+dist/
+apps/js/src/amslibclass/dist/
